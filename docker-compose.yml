@@ -1,0 +1,12 @@
+services:
+  build:
+    image: ghcr.io/stephane-d/sgdk
+    volumes:
+      - .:/src
+    command: -f /sgdk/makefile.gen
+
+  clean:
+    image: ghcr.io/stephane-d/sgdk
+    volumes:
+      - .:/src
+    command: -f /sgdk/makefile.gen clean
